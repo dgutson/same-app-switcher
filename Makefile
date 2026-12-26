@@ -5,6 +5,8 @@ LDLIBS = $(shell pkg-config --libs $(PKGS))
 PREFIX ?= $(HOME)/.local
 ZIG ?= zig
 
+all: same-app-switcher
+
 same-app-switcher: same-app-switcher.c
 
 install: same-app-switcher
@@ -19,4 +21,4 @@ install-zig: zig
 clean:
 	rm -rf same-app-switcher zig/zig-out zig/.zig-cache
 
-.PHONY: install zig install-zig clean
+.PHONY: all install zig install-zig clean
