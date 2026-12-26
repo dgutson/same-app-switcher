@@ -89,3 +89,7 @@ To stop it (the kernel keeps only the first 15 characters of a process name):
 ```sh
 pkill -x same-app-switch
 ```
+
+## License
+
+[MIT](LICENSE), Copyright (c) 2026 Daniel Gutson.
